@@ -1,0 +1,9 @@
+java/build/
+java/buscador.jar
+windows-dotnet/*/bin/
+windows-dotnet/*/obj/
+windows-dotnet/publish/
+paquete/
+artefacto-windows/
+*.zip
+__pycache__/
